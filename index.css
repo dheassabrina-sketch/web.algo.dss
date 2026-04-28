@@ -5,26 +5,26 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Outfit", sans-serif;
   
-  --color-brand-50: #f0f7ff;
-  --color-brand-100: #e0effe;
-  --color-brand-200: #bae0fd;
-  --color-brand-300: #7cc8fb;
-  --color-brand-400: #38a9f8;
-  --color-brand-500: #0e8ce1;
-  --color-brand-600: #026fbc;
-  --color-brand-700: #035898;
-  --color-brand-800: #074b7d;
-  --color-brand-900: #0c3f68;
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #d9e6ff;
+  --color-brand-200: #bcd3ff;
+  --color-brand-300: #8eb7ff;
+  --color-brand-400: #5890ff;
+  --color-brand-500: #3366ff;
+  --color-brand-600: #004AAD;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
 }
 
 @layer base {
   body {
-    @apply bg-white text-slate-900 antialiased;
+    @apply bg-[#F9FAFB] text-slate-900 antialiased;
     font-family: var(--font-sans);
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display text-slate-900;
+    @apply font-display text-slate-900 font-bold;
   }
 }
 
@@ -33,13 +33,13 @@
 }
 
 .btn-primary {
-  @apply bg-brand-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:bg-brand-700 hover:shadow-lg active:scale-95 disabled:opacity-50;
+  @apply bg-brand-600 text-white px-6 py-3 rounded-xl font-bold transition-all hover:bg-brand-700 hover:shadow-lg active:scale-95 disabled:opacity-50;
 }
 
 .btn-secondary {
-  @apply bg-brand-50 text-brand-700 px-6 py-3 rounded-full font-semibold transition-all hover:bg-brand-100 active:scale-95;
+  @apply bg-white text-brand-600 border border-brand-200 px-6 py-3 rounded-xl font-bold transition-all hover:bg-brand-50 active:scale-95;
 }
 
-.card-hover {
-  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+.card-shadow {
+  @apply bg-white rounded-2xl border border-slate-100 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
 }
